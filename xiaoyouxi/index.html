@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7ff">
+  <title>点点乐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-card">
+    <header class="game-header">
+      <div>
+        <p class="eyebrow">轻松一下 · 挑战手速</p>
+        <h1>点点乐</h1>
+      </div>
+      <div class="sparkle" aria-hidden="true">✦</div>
+    </header>
+
+    <section class="scoreboard" aria-label="游戏状态">
+      <div class="stat"><span>得分</span><strong id="score">0</strong></div>
+      <div class="stat timer-stat"><span>剩余时间</span><strong><span id="time">30</span><small>秒</small></strong></div>
+    </section>
+
+    <section id="play-area" class="play-area" aria-label="游戏区域">
+      <div id="message" class="message">
+        <span class="message-icon" aria-hidden="true">👆</span>
+        <p>准备好了吗？<br><span>点击开始，30 秒内尽量多点中圆点！</span></p>
+      </div>
+      <button id="target" class="target" type="button" aria-label="点击目标" hidden>✦</button>
+    </section>
+
+    <button id="start-button" class="start-button" type="button">开始游戏</button>
+    <button id="replay-button" class="replay-button" type="button">重玩一局</button>
+    <p class="tip">看到圆点就点它，看看你能拿几分！</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
+
